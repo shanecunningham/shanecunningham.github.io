@@ -1,30 +1,25 @@
 # Blog handover: cunninghamshane.com
 
-Last updated 2026-10-23, 1:40 am CT.
-
-**Overnight (1:00 to 1:20 am):**
-- **Old internal links fixed:** 8 links in 7 posts pointed to pre-migration URLs. They now point to `/posts/<slug>/`, and none of the 2,233 internal links are broken. Live in commit `6ef4763`.
-- **Demo post restored:** I deleted the archie theme's demo post by mistake. It's back, unchanged and still a draft (commit `cd0dae3`).
-- **Rule going forward:** nothing gets deleted, whether posts, branches or files.
+Last updated 2026-12-08, 9:10 pm CT.
 
 ## Where things stand
 
 The site is live at https://cunninghamshane.com on the new **mono-pop** theme, deployed by GitHub Actions from `main`.
 
 - **Repo:** `shanecunningham/shanecunningham.github.io`. The default branch is `main`, and the github-pages environment allows deploys from `main` only.
-- **CI:** `.github/workflows/hugo.yaml` deploys on push to `main` and runs a build-only check on pull requests. Hugo is pinned to 0.168.0, the latest release as of Oct 13.
-- **Posts:** all 85 old posts are converted from WordPress HTML to Markdown under `content/posts/`, at `/posts/<slug>/`. 81 are marked `archived: true` and show an "Archived" note. No posts were deleted.
-- **New post:** "Hello, world (again)" (`content/posts/hello-world-again.md`) shows kubectl + jq one-liners.
-- **Home page:** shows the 2 newest posts, then "archive by year" and "all posts" links. The count is `params.homePosts` in `hugo.toml`.
-- **Layout:** the column and type scale up on wide screens, with steps at 1440, 1920 and 2560px. These are the `--k` and `--wrap` variables in `themes/mono-pop/assets/css/main.css`.
-- **About page:** one paragraph about the blog's history. No bio, and no GitHub link anywhere.
-- **Security:** credentials and a personal email were redacted from old OpenStack and Tectonic code samples. The old values are still in git history; rotate anything that might still be live.
+- **CI:** `.github/workflows/hugo.yaml` deploys on push to `main` and runs a build-only check on pull requests. Hugo is pinned to 0.168.0.
+- **Posts:** all 85 old posts converted from WordPress HTML to Markdown under `content/posts/`, at `/posts/<slug>/`. 81 are marked `archived: true` and show an "Archived" note. Plus "Hello, world (again)" (kubectl + jq one-liners) and "Things I learned today" (Dec 8). No posts were deleted.
+- **Images:** done (PR #43). 39 images in 12 posts pointed at dead hosts. 5 had Wayback Machine captures and now live in page bundles; the other 34 (Rackspace CDN screenshots, 2013–2015) were never archived — verified with exact, wildcard and filename CDX searches — and are replaced with an "*(Image no longer available.)*" note. `tools/recover_images.py` is kept in case more posts get migrated.
+- **Home page:** shows the 2 newest posts, then "archive by year" and "all posts" links. The count is `params.homePosts` in `hugo.toml`. GitHub and LinkedIn links were added in PR #39 — **with placeholder URLs** (see open decisions).
+- **Layout:** the column and type scale up on wide screens, with steps at 1440, 1920 and 2560px. These are the `--k` and `--wrap` variables in `themes/mono-pop/assets/css/main.css`. Footer credit line is 10px; the top bar has an orange-to-purple gradient.
+- **About page:** one paragraph about the blog's history. No bio.
+- **Security:** credentials and a personal email were redacted from old OpenStack and Tectonic code samples during migration. A full secret audit of everything committed (API keys, tokens, passwords, private key blocks, emails, long hex strings, and the two public gists the old posts link to) was run on Dec 8: **the current tree is clean**. The old pre-redaction values are still in git history; rotate anything that might still be live.
 
-PRs and pushes so far: #35 (master to main), #36 (theme and post cleanup, merged), then direct pushes to `main` for the About page, the home-page post count and the hello-world post.
+Recent work: PR #38 (name prompt), #39 (social links, placeholder URLs), #40–#41 (footer size), #42 (top bar gradient), #43 (image recovery), #44 ("Things I learned today" post).
 
 ## Open decisions
 
-1. **Colors.** The current site is still the violet and mint palette. Six no-purple, no-blue options are on the design canvas, in the bottom row ("D color options"):
+1. **Colors.** The site is still the violet and mint palette (`--accent: #5b3df5`, `--accent2: #007a5a`). Six no-purple, no-blue options are on the design canvas, in the bottom row ("D color options"):
    - E: rust + teal
    - F: forest + amber
    - G: neutral with a color per tag
@@ -33,13 +28,15 @@ PRs and pushes so far: #35 (master to main), #36 (theme and post cleanup, merged
    - J: tangerine + sage
 
    Pick one, or a mix, and it gets applied to `main.css`. The tokens are at the top of the file: `--accent`, `--accent2`, `--hl`, `--chip`, and the `.chroma` syntax colors.
+2. **Placeholder social URLs.** PR #39 added GitHub and LinkedIn links to the site with placeholder URLs. Put the real ones in, or take the links out.
 
 ## To do
 
-- [ ] **Recover images.** 39 images in 13 posts point to dead hosts. Run on the PC, from the repo root: `python tools/recover_images.py --dry-run`, then without `--dry-run`. It pulls archived copies from the Wayback Machine into page bundles, and replaces missing ones with a short note. Commit and push.
-- [ ] **Sync the local repo.** The local clone is on `cleanup` and behind `main`: `git switch main; git pull`.
-- [ ] **Old branches.** There are 14 old branches on GitHub, all merged into `main` except `test` (one commit, "test 2"). Keep them or tidy them later; your call.
-- [ ] **Match local Hugo to CI.** `winget upgrade Hugo.Hugo.Extended` gets it to 0.168.
+- [x] **Recover images.** Done in PR #43 (see "Where things stand").
+- [x] **Sync the local repo.** Done — the clone is on `main` and current.
+- [x] **Secret audit.** Done Dec 8, current tree clean (see Security above).
+- [ ] **Old branches.** 24 remote branches. All are merged or superseded, including the three that show diffs against `main` (`test`, `name-color`, `smaller-footer` — the footer change is already on `main`, the rest is stale). Tidy them when you get a chance; nothing needs keeping for content.
+- [ ] **Match local Hugo to CI.** Local is 0.160.1, CI is 0.168: `winget upgrade Hugo.Hugo.Extended`.
 - [ ] **Test the one-liners.** Run the hello-world one-liners against a real cluster once. They were tested against sample `kubectl` JSON, not a live cluster.
 
 ## Ideas parked
@@ -62,5 +59,6 @@ PRs and pushes so far: #35 (master to main), #36 (theme and post cleanup, merged
 - Live site: https://cunninghamshane.com
 - Repo: https://github.com/shanecunningham/shanecunningham.github.io
 - Theme PR: https://github.com/shanecunningham/shanecunningham.github.io/pull/36
+- Image recovery PR: https://github.com/shanecunningham/shanecunningham.github.io/pull/43
 - Design canvas (mockups A to D, color options E to J): https://claude.ai/artifact/DANoHh9NQayEyEuTWbmVnk
 - Migration plan doc: https://claude.ai/artifact/9eKWzkVT6A6F2oFU2twp5g
