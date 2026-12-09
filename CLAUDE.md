@@ -26,14 +26,12 @@ Personal Hugo blog for cunninghamshane.com, deployed to GitHub Pages by `.github
 - Never publish real credentials, tokens or personal email addresses in code samples. Use `<redacted>` or `you@example.com`.
 - Raw HTML is not rendered (Goldmark's default). Write Markdown.
 
-## Pending: recover images
+## Done: image recovery (PR #43)
 
-39 images in 13 posts still point to hosts that no longer exist: the old WordPress uploads and a Rackspace CDN. To restore whatever the Wayback Machine has:
+39 images in 12 posts pointed to hosts that no longer exist: the old WordPress uploads and a Rackspace CDN. `tools/recover_images.py` ran against the Wayback Machine: 5 images had captures and now live in page bundles; the 34 Rackspace screenshots were never archived (verified with exact, wildcard and filename CDX searches) and were replaced with an "(Image no longer available)" note. Keep the script around in case new posts get migrated.
 
 ```sh
 python tools/recover_images.py --dry-run   # see what is archived
 python tools/recover_images.py             # download, make page bundles, rewrite links
 hugo server -D                             # check the affected posts
 ```
-
-Images with no archived copy are replaced with a short "(Image no longer available)" note. Commit the result.
