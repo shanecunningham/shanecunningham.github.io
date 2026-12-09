@@ -1,13 +1,13 @@
 # Blog handover: cunninghamshane.com
 
-Last updated 2026-12-08, 9:10 pm CT.
+Last updated 2026-12-08, 9:25 pm CT.
 
 ## Where things stand
 
 The site is live at https://cunninghamshane.com on the new **mono-pop** theme, deployed by GitHub Actions from `main`.
 
 - **Repo:** `shanecunningham/shanecunningham.github.io`. The default branch is `main`, and the github-pages environment allows deploys from `main` only.
-- **CI:** `.github/workflows/hugo.yaml` deploys on push to `main` and runs a build-only check on pull requests. Hugo is pinned to 0.168.0.
+- **CI:** `.github/workflows/hugo.yaml` deploys on push to `main` and runs a build-only check on pull requests. Hugo is pinned to 0.171.2, matching the local install (bumped in PR #45).
 - **Posts:** all 85 old posts converted from WordPress HTML to Markdown under `content/posts/`, at `/posts/<slug>/`. 81 are marked `archived: true` and show an "Archived" note. Plus "Hello, world (again)" (kubectl + jq one-liners) and "Things I learned today" (Dec 8). No posts were deleted.
 - **Images:** done (PR #43). 39 images in 12 posts pointed at dead hosts. 5 had Wayback Machine captures and now live in page bundles; the other 34 (Rackspace CDN screenshots, 2013–2015) were never archived — verified with exact, wildcard and filename CDX searches — and are replaced with an "*(Image no longer available.)*" note. `tools/recover_images.py` is kept in case more posts get migrated.
 - **Home page:** shows the 2 newest posts, then "archive by year" and "all posts" links. The count is `params.homePosts` in `hugo.toml`. GitHub and LinkedIn links were added in PR #39 — **with placeholder URLs** (see open decisions).
@@ -35,8 +35,8 @@ Recent work: PR #38 (name prompt), #39 (social links, placeholder URLs), #40–#
 - [x] **Recover images.** Done in PR #43 (see "Where things stand").
 - [x] **Sync the local repo.** Done — the clone is on `main` and current.
 - [x] **Secret audit.** Done Dec 8, current tree clean (see Security above).
+- [x] **Match local Hugo to CI.** Done: local upgraded to 0.171.2 via winget, CI pin bumped to match (PR #45).
 - [ ] **Old branches.** 24 remote branches. All are merged or superseded, including the three that show diffs against `main` (`test`, `name-color`, `smaller-footer` — the footer change is already on `main`, the rest is stale). Tidy them when you get a chance; nothing needs keeping for content.
-- [ ] **Match local Hugo to CI.** Local is 0.160.1, CI is 0.168: `winget upgrade Hugo.Hugo.Extended`.
 - [ ] **Test the one-liners.** Run the hello-world one-liners against a real cluster once. They were tested against sample `kubectl` JSON, not a live cluster.
 
 ## Ideas parked
@@ -60,5 +60,6 @@ Recent work: PR #38 (name prompt), #39 (social links, placeholder URLs), #40–#
 - Repo: https://github.com/shanecunningham/shanecunningham.github.io
 - Theme PR: https://github.com/shanecunningham/shanecunningham.github.io/pull/36
 - Image recovery PR: https://github.com/shanecunningham/shanecunningham.github.io/pull/43
+- Hugo bump PR: https://github.com/shanecunningham/shanecunningham.github.io/pull/45
 - Design canvas (mockups A to D, color options E to J): https://claude.ai/artifact/DANoHh9NQayEyEuTWbmVnk
 - Migration plan doc: https://claude.ai/artifact/9eKWzkVT6A6F2oFU2twp5g
