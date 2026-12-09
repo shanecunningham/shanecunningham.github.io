@@ -31,4 +31,4 @@ This is my first try with ZFS and I know I have a lot to learn about the best wa
 
 [HardOCP thread on napp-it](http://hardforum.com/showthread.php?t=1573272&highlight=nappit)
 
-![vsphere](http://cunninghamshane.com/wp-content/uploads/2012/11/vsphere-300x225.png)
+![vsphere](vsphere-300x225.png)

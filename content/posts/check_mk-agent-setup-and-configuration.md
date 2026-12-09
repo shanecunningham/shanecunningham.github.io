@@ -90,7 +90,7 @@ Precompiling host checks...OK
 Restarting Nagios...OK
 ```
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/node1_checks.png)
+*(Image no longer available.)*
 
 From the available GUIs available I prefer the Check_MK GUI. It has some awesome built in graphing for all checks. It has graphs for each check from 4 hours, 24 hours, 1 week, 1 month and 1 year. All done automagically.
 

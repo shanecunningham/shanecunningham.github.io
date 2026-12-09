@@ -141,7 +141,7 @@ glance_swift_store_user: '{{ rackspace_cloud_tenant_id }}:{{ rackspace_cloud_use
 
 **MaaS Config** - For MaaS, create an entity at https://intelligence.rackspace.com/cloud/entities for each of your hosts, the label has to match your servers hostnames. I created infra01 and compute01. The MaaS playbooks will install the monitoring agent to those hosts and setup the checks and alarms. For maas\_notification\_plan, grab the ID from https://intelligence.rackspace.com/cloud/notification-plans, either use the default or create a new one. My notification plan does both email and SMS alerts.
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_email.png)
+*(Image no longer available.)*
 
 ```console
 root@infra01:/opt/rpc-openstack/openstack-ansible/playbooks# grep -v '^#' /etc/openstack_deploy/user_extras_variables.yml| grep maas
@@ -278,15 +278,15 @@ infra01_nova_scheduler_container-638e2856 : ok=64   changed=39   unreachable=0  
 
 Whoo! OpenStack should be installed! If you ran into any errors I usually rerun the playbook a couple times and you can add -vvv for additional debugging.
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_dash_services.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_dash_compute.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_dash_network.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_dash_block.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_dash_orch.png)
+*(Image no longer available.)*
 
 Here's some various commands ran on the environment after a successful Kilo deployment.
 
@@ -382,9 +382,9 @@ root@infra01_utility_container-0276d803:/# nova hypervisor-list
 # openstack-ansible setup-logging.yml
 ```
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_kabana2.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_kibana3.png)
+*(Image no longer available.)*
 
 **setup-maas.yml** - If our maas variables are set and the entities in Cloud Monitoring match our hostnames we can setup MaaS.
 
@@ -395,23 +395,23 @@ root@infra01_utility_container-0276d803:/# nova hypervisor-list
 
 Here are some screenshots from my two node setup and MaaS.
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_infra01_checks.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_infra01_checks2.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_keystone_apiresponse.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_keystone_apiresponse2.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_nova_apiresponse.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_neutron_apiresponse.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_cinder_apiresponse.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_glance_apiresponse.png)
+*(Image no longer available.)*
 
-![](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kilo_horizon.png)
+*(Image no longer available.)*
 
 Rackspace Cloud Monitoring is a free service and with the Intelligence dashboard is a really nice way to monitor the environment.
 
