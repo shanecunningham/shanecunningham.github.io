@@ -83,8 +83,8 @@ Mem:          7984        285       7699          0          4       144
 Swap:            0          0          0
 ```
 
-![coreos2](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/coreos2.png)
+*(Image no longer available: coreos2.)*
 
-![coreos1](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/coreos1.png)
+*(Image no longer available: coreos1.)*
 
 This is just an example, as you probably know CoreOS is changing frequently so this solution could change at any time.

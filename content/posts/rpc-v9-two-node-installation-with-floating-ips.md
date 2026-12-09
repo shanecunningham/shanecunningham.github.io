@@ -88,7 +88,7 @@ root@infra1:/opt/os-ansible-deployment/rpc_deployment# ansible-playbook -e @/etc
 
 [Verify](http://docs.rackspace.com/rpc/api/v9/bk-rpc-installation/content/sec-playbooks-infrastructure-verify.html) the infrastructure playbook ran successfully. At this point you should be able to hit your Kibana interface at https://IP:8443. Isn't that an awesome Kibana dashboard?
 
-![kibana_small](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kibana_small.png)
+*(Image no longer available: kibana_small.)*
 
 Now we run the main OpenStack playbooks, these can take some time to complete.
 

@@ -141,7 +141,7 @@ root@infra1:/opt/os-ansible-deployment/rpc_deployment# ansible-playbook -e @/etc
 
 [Verify](http://docs.rackspace.com/rpc/api/v9/bk-rpc-installation/content/sec-playbooks-infrastructure-verify.html) the infrastructure playbook ran successfully. At this point you should be able to hit your Kibana interface at https://192.168.1.100:8443. The user is 'kibana' and the password can be found in 'kibana\_password' in user_variables.yml.
 
-[![kibana_icehouse](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kibana_icehouse.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kibana_icehouse.png)
+[*(Image no longer available: kibana_icehouse.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kibana_icehouse.png)
 
 Now we run the main OpenStack playbooks, these can take some time to complete.
 
@@ -150,7 +150,7 @@ root@infra1:/opt/os-ansible-deployment/rpc_deployment# ansible-playbook -e @/etc
  playbooks/openstack/openstack-setup.yml
 ```
 
-[![horizon](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/horizon1.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/horizon1.png)
+[*(Image no longer available: horizon.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/horizon1.png)
 
 OpenStack should be installed!
 
@@ -178,9 +178,9 @@ root@infra1:/opt/os-ansible-deployment/rpc_deployment# ansible-playbook -e @/etc
  playbooks/monitoring/maas_cdm.yml
 ```
 
-[![maas_1](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas1.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas1.png)
+[*(Image no longer available: maas_1.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas1.png)
 
-[![maas_3](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas3.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas3.png)
+[*(Image no longer available: maas_3.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas3.png)
 
 Did I mention Cloud Monitoring is free? :D
 
@@ -290,19 +290,19 @@ Our monitoring system picked up some raises in API response time, but the only c
 
 infra1 node CPU and RAM visuals during the upgrade.
 
-[![maas_juno_infra1](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_infra1.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_infra1.png)
+[*(Image no longer available: maas_juno_infra1.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_infra1.png)
 
 Keystone API during upgrade.
 
-[![maas_juno_keystone](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_keystone.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_keystone.png)
+[*(Image no longer available: maas_juno_keystone.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_keystone.png)
 
 Neutron API during upgrade.
 
-[![maas_juno_neutron](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nuetron.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nuetron.png)
+[*(Image no longer available: maas_juno_neutron.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nuetron.png)
 
 Nova API during upgrade.
 
-[![maas_juno_nova](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nova.png)](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nova.png)
+[*(Image no longer available: maas_juno_nova.)*](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/maas_juno_nova.png)
 
 Pinging to the running instance from my laptop during the upgrade.
 

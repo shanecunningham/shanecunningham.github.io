@@ -539,9 +539,9 @@ kube-system   pod-checkpointer-node1                     1/1       Running   0  
 
 Here are some screenshots from the Kubernetes dashboard from a two node setup.
 
-![kubedashboard](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kubedashboard1.png)
+![kubedashboard](kubedashboard1.png)
 
-![kubedashboard](https://6dbddbf8e5efac8bed3b-f96466f7bd752d7ade3ea7b63a5a8dcd.ssl.cf1.rackcdn.com/kubedashboard2.png)
+![kubedashboard](kubedashboard2.png)
 
 Not knowing about bootkube and matchbox two weeks ago I'm really impressed with the work that's gone into the projects. It makes the full process of describing your environment in YAML/JSON files (something I like from openstack-ansible) to PXE booting and bootstrapping bare metal servers into a Kubernetes cluster impressively simple. All of these manual steps can easily be converted to an Ansible playbook or any other configuration management software. The projects are moving quickly and some of this workflow will probably change. I'm looking forward to where these projects go, making larger scale, bare-metal/self-hosted clusters as simple as possible. Some additional information can be found with the following links.
 
