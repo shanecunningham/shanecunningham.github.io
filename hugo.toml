@@ -26,8 +26,8 @@ enableRobotsTXT = true
   defaultTheme = "light"
   googleFonts = true
   showToc = true
-  # Posts shown on the home page; the rest are under /posts and /archive
-  homePosts = 2
+  # Newest non-archived posts shown on the home page; the rest are under /posts and /archive
+  homePosts = 8
 
   # TODO: placeholder URLs, replace with the real profiles
   [[params.social]]
