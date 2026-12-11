@@ -25,7 +25,7 @@ Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, Capacity, Sp
 
 `Speed` says what the stick is rated for; `ConfiguredClockSpeed` says what it's running at. The answer was 4800 — the JEDEC fallback default. The EXPO memory profile had never been enabled, so the machine had been quietly running at three-quarters speed the whole time.
 
-The fix had one wrinkle: the BIOS was the launch version, nearly two years old. Memory compatibility and EXPO training got real attention in later AGESA updates, so the order mattered — BIOS update first (from a USB stick; consumer boards don't flash themselves), then EXPO Profile 1, then re-check. Both sticks now report 6000 configured.
+The fix had one wrinkle: the BIOS was the launch version, nearly two years old. Memory compatibility and EXPO training got real attention in later AGESA updates, so the order mattered — BIOS update first (from a USB stick; consumer boards don't flash themselves), then EXPO Profile 1, then re-check. Both sticks now report 6000 configured. The full procedure — the RAM-upgrade dead end, the Q-Flash steps, and the brick insurance — is in [Updating a launch-version BIOS with Q-Flash](/posts/bios-qflash-walkthrough/).
 
 Lesson: rated speed and actual speed are two different numbers, and the platform's default is almost always the slow one. Check `ConfiguredClockSpeed` before blaming the software for slowness.
 
