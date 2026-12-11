@@ -3,6 +3,7 @@ title: "Two Linux notes"
 date: 2012-03-29T03:17:26Z
 description: "Routing browser traffic through an SSH SOCKS tunnel with ssh -D, and viewing the process tree with pstree -p."
 tags: ["linux", "networking"]
+archived: true
 ---
 
 **SSH Tunnel for web traffic**

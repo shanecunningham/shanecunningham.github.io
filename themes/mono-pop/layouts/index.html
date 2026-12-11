@@ -9,16 +9,20 @@
   {{- end }}
 </section>
 
-{{- $posts := where site.RegularPages "Section" "posts" }}
+{{- $allPosts := where site.RegularPages "Section" "posts" }}
 {{- $n := site.Params.homePosts | default 2 }}
 <h2 class="section-label">// latest posts</h2>
-{{ range first $n $posts }}
-{{ partial "post-card.html" . }}
-{{ end }}
-{{- if gt (len $posts) $n }}
+{{- $shown := 0 }}
+{{- range $allPosts }}
+  {{- if and (not .Params.archived) (lt $shown $n) }}
+    {{ partial "post-card.html" . }}
+    {{- $shown = add $shown 1 }}
+  {{- end }}
+{{- end }}
+{{- if gt (len $allPosts) $n }}
 <nav class="pager pager--home" aria-label="More posts">
   <a href="{{ "/archive/" | relURL }}">archive by year</a>
-  <a href="{{ "/posts/" | relURL }}">all {{ len $posts }} posts »</a>
+  <a href="{{ "/posts/" | relURL }}">all {{ len $allPosts }} posts »</a>
 </nav>
 {{- end }}
 {{ end }}
