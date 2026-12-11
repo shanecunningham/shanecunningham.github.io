@@ -2,7 +2,7 @@
 title: "Things I learned today"
 date: 2026-12-08T00:00:00-06:00
 description: "Evaluating a Claude Code plugin for porting to pi, reusing one local model across two harnesses, how far the Wayback Machine could rescue the blog's dead images, and a git mistake from November worth keeping."
-tags: ["pi", "qwen4", "localLLM"]
+tags: ["til", "pi", "qwen4", "local-llm"]
 ---
 
 A day of small investigations: looking at my own tools from the outside, pointing a second app at the same local model, digging through conversation history, and finding out which of the blog's dead images the internet actually kept. Plus one lesson from back on November 22 that deserves to stay.
