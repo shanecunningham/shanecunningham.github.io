@@ -29,14 +29,13 @@ enableRobotsTXT = true
   # Newest non-archived posts shown on the home page; the rest are under /posts and /archive
   homePosts = 8
 
-  # TODO: placeholder URLs, replace with the real profiles
   [[params.social]]
     name = "github"
-    url = "https://github.com/your-username"
+    url = "https://github.com/shanecunningham"
 
   [[params.social]]
     name = "linkedin"
-    url = "https://www.linkedin.com/in/your-username"
+    url = "https://www.linkedin.com/in/shanecu/"
 
   [[params.social]]
     name = "rss"
