@@ -1,5 +1,5 @@
 ---
-title: "Things I learned today"
+title: "TIL - your RAM is probably running slower than you think"
 date: 2026-12-10T00:00:00-06:00
 description: "A vendored Hugo theme that never needed its own repo, RAM quietly running below its rated speed, a mini PC that turned out to be a bad LLM server but a good 24/7 agent host, and the one where an API key got redacted mid-flight."
 tags: ["til", "homelab", "hardware", "local-llm"]
