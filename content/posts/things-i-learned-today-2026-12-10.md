@@ -2,7 +2,7 @@
 title: "TIL - your RAM is probably running slower than you think"
 date: 2026-12-10T00:00:00-06:00
 description: "A vendored Hugo theme that never needed its own repo, RAM quietly running below its rated speed, a mini PC that turned out to be a bad LLM server but a good 24/7 agent host, and the one where an API key got redacted mid-flight."
-tags: ["til", "homelab", "hardware", "local-llm"]
+tags: ["til", "pi", "qwen4", "homelab", "hardware", "local-llm"]
 ---
 
 Five sessions today, spanning the blog repo, a desktop BIOS update, and a tiny headless PC that ended up with a day job. The short version: most of what I "knew" about my own hardware was a default I never checked, and the most useful fix was letting go of an upgrade I wanted.
