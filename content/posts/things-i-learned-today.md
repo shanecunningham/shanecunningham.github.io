@@ -1,5 +1,5 @@
 ---
-title: "Things I learned today"
+title: "TIL - you can recover dead blog images with the Wayback Machine"
 date: 2026-12-08T00:00:00-06:00
 description: "Evaluating a Claude Code plugin for porting to pi, reusing one local model across two harnesses, how far the Wayback Machine could rescue the blog's dead images, and a git mistake from November worth keeping."
 tags: ["til", "pi", "qwen4", "local-llm"]
