@@ -2,7 +2,7 @@
 title: "Hello, world (again)"
 date: 2026-10-23T00:00:00-05:00
 description: "The blog has a new look and a fresh start, plus four kubectl one-liners for a quick read on any cluster."
-tags: ["kubernetes", "meta"]
+tags: ["kubernetes", "meta", "claude"]
 ---
 
 This blog has been offline and online a few times since 2010, through WordPress, Ghost and Hugo. It's back with a new look and a fresh start.
