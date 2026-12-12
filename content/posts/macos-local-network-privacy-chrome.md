@@ -64,6 +64,8 @@ Two caveats worth knowing. First, these exemptions aren't scoped to a particular
 
 I went with the reset path first because it's the surgical option, but the subnet exemption is the fix that survives future Chrome updates, and it's parked in my notes for next time.
 
+To be clear: I'm not advocating for this — I'm noting it exists. The knob is real and documented, but it's a genuine security trade, and for most people the per-app reset is the right first move. I've kept the command around for the day a privilege breaks again, not as advice.
+
 ## Takeaways
 
 - **`ERR_ADDRESS_UNREACHABLE` for a service that's demonstrably up means look below the browser.** A kernel refusing `connect()` is a policy signal, not a network fault.
