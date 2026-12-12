@@ -58,7 +58,11 @@ sudo defaults write com.apple.network.local-network AllowedWiFiLocalNetworkAddre
 sudo defaults write com.apple.network.local-network AllowedEthernetLocalNetworkAddresses -array "192.168.1.0/24"
 ```
 
-Reboot, and connections to that range work regardless of what state any app's privilege is in. The trade-off: you're weakening the privacy gate for that subnet — any app can now reach devices on it without a prompt. Keep the range as small as you can manage; a /24, not a /16. I went with the reset path first because it's the surgical option, but the subnet exemption is the fix that survives future Chrome updates, and it's parked in my notes for next time.
+Reboot, and connections to that range work regardless of what state any app's privilege is in. The trade-off: you're weakening the privacy gate for that subnet — any app can now reach devices on it without a prompt. Keep the range as small as you can manage; a /24, not a /16.
+
+Two caveats worth knowing. First, these exemptions aren't scoped to a particular network — they're keyed to the IP range, so if you connect to a hotel or conference network that happens to use the same range (192.168.1.x is a very common default), every app on your Mac gets promptless on-link access there too. Second, Apple positions this feature for site administrators and CI machines — controlled environments — not necessarily for a laptop that travels. If your threat model includes untrusted networks, the per-app grant is the safer choice; the subnet exemption is a convenience you're accepting the cost of.
+
+I went with the reset path first because it's the surgical option, but the subnet exemption is the fix that survives future Chrome updates, and it's parked in my notes for next time.
 
 ## Takeaways
 
