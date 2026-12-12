@@ -3,6 +3,7 @@ title: "Updating a launch-version BIOS with Q-Flash"
 date: 2026-12-10T00:00:00-06:00
 description: "I went to ask about buying more RAM, found my 6000 MT/s kit running at 4800 instead, and came out of the evening with a flashed launch-version BIOS — the decisions and the flow behind the fix."
 tags: ["hardware", "homelab", "pi", "qwen4"]
+draft: true
 ---
 
 Today's TIL post gives my RAM speed lesson one paragraph: rated 6000, running 4800, fixed by updating the BIOS and flipping a toggle. That paragraph was hiding a whole evening — a RAM upgrade I argued myself out of, a two-year-old launch firmware, and a sequence of decisions worth writing down. The click-by-click is on the vendor's support page and in every motherboard forum; what's worth keeping is the order of operations and why it matters.
