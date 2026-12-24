@@ -1,0 +1,6 @@
+{{- /* A text box set in Shellvetica, a font that contains a tiny shell. The font does all the work, there is no JavaScript.
+       Pass a dict: "text" (what is already typed) and "rows". */ -}}
+<div class="shell">
+  <textarea class="shell__box" rows="{{ .rows | default 5 }}" aria-label="Toy shell. Type a command, then a space and a backslash to run it." spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off">{{ .text }}</textarea>
+  <p class="shell__hint">Type a command, then a space and a <code>\</code> to run it. Enter does nothing. The output is drawn by a font, <a href="https://eieio.games/shellvetica/">Shellvetica</a>. No JavaScript, and Safari may struggle.</p>
+</div>

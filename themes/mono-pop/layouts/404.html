@@ -1,6 +1,7 @@
 {{ define "main" }}
 <header class="page-head">
   <h1 class="page-title">404</h1>
-  <p class="page-desc">That page does not exist. <a href="{{ "/" | relURL }}">Go back home</a>.</p>
+  <p class="page-desc">That page does not exist. <a href="{{ "/" | relURL }}">Go back home</a>, or look for it yourself:</p>
 </header>
+{{ partial "shell.html" (dict "text" "$ help \\") }}
 {{ end }}

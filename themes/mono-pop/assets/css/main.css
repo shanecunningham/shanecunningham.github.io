@@ -213,6 +213,27 @@ a:hover { color: var(--accent); }
 .chroma .line:has(.gd) { background: rgba(255, 120, 140, 0.14); margin: 0 -16px; padding: 0 16px; }
 .chroma .line:has(.gi) { background: rgba(78, 224, 176, 0.14); margin: 0 -16px; padding: 0 16px; }
 
+/* Toy shell (partial: shell.html). The font holds the shell and is only downloaded on pages that use it.
+   The font wraps its output at 54 characters and places it by its own line height (one line of input is three
+   lines of output), so keep the width and line-height as they are. The type shrinks to fit small screens. */
+@font-face {
+  font-family: Shellvetica;
+  src: url("/fonts/shellvetica/Shellvetica.ttf") format("truetype");
+  font-display: block;
+}
+.shell { margin: 0 0 32px; }
+.shell__box {
+  display: block; box-sizing: content-box; width: 54ch; max-width: none; margin: 0; padding: 16px 16px 1lh; scroll-padding-bottom: 1lh;
+  border: 1px solid var(--codeline); border-radius: 10px; background: var(--codebg); color: #e8e6f0;
+  font: 19px/normal Shellvetica, var(--mono); letter-spacing: 0; white-space: pre-wrap; resize: none;
+}
+@media (max-width: 723px) {
+  /* 54 characters are 30.69em wide; 66px is the page margin plus the box's padding and border. */
+  .shell__box { padding: 8px 8px 1lh; font-size: min(19px, calc((100vw - 66px) / 30.7)); }
+}
+.shell .shell__hint { margin: 10px 0 0; font-size: calc(14px * var(--k)); color: var(--muted); }
+.shell__hint code { white-space: pre; }
+
 /* Archive */
 .archive-year { margin: 40px 0 12px; font-family: var(--mono); font-size: calc(13px * var(--k)); font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .archive-count { color: var(--accent); }
